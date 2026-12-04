@@ -7,6 +7,7 @@ body{
     height: 100vh;
     margin: 0px;
     background-color: #21170c;
+    display: flex;
 }
 
 #boothBg{
@@ -16,6 +17,7 @@ body{
     margin: 0 auto;
     display: inline-flex;
     align-items: center;
+    align-self: center;
 }
 
 #theBooth{
