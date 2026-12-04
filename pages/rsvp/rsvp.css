@@ -10,6 +10,10 @@ body{
     display: flex;
 }
 
+#theText{
+    color: beige;
+}
+
 #boothBg{
     background-color: #72360F;
     height: 100%;
