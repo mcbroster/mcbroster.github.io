@@ -13,5 +13,13 @@ body{
     background-color: #72360F;
     height: 100%;
     width: 40%;
-    align-self: center;
+    margin: 0 auto;
+}
+
+#theBooth{
+    background-image: url(/images/brownpix.png);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    vertical-align: center;
 }
