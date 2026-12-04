@@ -18,8 +18,8 @@ body{
 
 #theBooth{
     background-image: url(/images/brownpix.png);
-    background-size: cover;
+    background-size: contain;
     background-position: center;
     background-repeat: no-repeat;
-    vertical-align: center;
+    height: 500px;
 }
