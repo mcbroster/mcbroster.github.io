@@ -37,6 +37,28 @@ body{
   }
 }
 
+.move-down{
+  animation: move-effect 1s ease-out;
+}
+
+@keyframes move-effect{
+  0%{
+    transform: translate(20px);
+  }
+  20%{
+    transform: translate(20px);
+  }
+  40%{
+    transform: translate(20px);
+  }
+  60%{
+    transform: translate(20px);
+  }
+  80%{
+    transform: translate(20px);
+  }
+}
+
 #theText{
   color: beige;
 }
