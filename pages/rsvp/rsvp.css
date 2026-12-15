@@ -1,22 +1,22 @@
 html{
-    height: 100vh;
-    width: 100vw;
+  height: 100vh;
+  width: 100vw;
 }
 
 body{
-    height: 100vh;
-    margin: 0px;
-    background-color: #21170c;
-    display: flex;
+  height: 100vh;
+  margin: 0px;
+  background-color: #21170c;
+  display: flex;
 }
 
 #flash{
-    background-color: white;
-    opacity: 0;
-    height: 100vh;
-    width: 100vw;
-    position: absolute;
-    z-index: -100;
+  background-color: white;
+  opacity: 0;
+  height: 100vh;
+  width: 100vw;
+  position: absolute;
+  z-index: -100;
 }
 
 .flash-active {
@@ -38,26 +38,50 @@ body{
 }
 
 #theText{
-    color: beige;
+  color: beige;
 }
 
 #boothBg{
-    background-color: #8a522d;
-    height: 100%;
-    width: 40%;
-    margin: 0 auto;
-    display: inline-flex;
-    flex-direction: column;
-    align-items: center;
-    align-self: center;
-    justify-content: center;
+  background-color: #8a522d;
+  height: 100%;
+  width: 40%;
+  margin: 0 auto;
+  display: inline-flex;
+  flex-direction: column;
+  align-items: center;
+  align-self: center;
+  justify-content: center;
 }
 
 #theBooth{
-    background-image: url(/images/brownpix.png);
-    background-size: contain;
-    background-position: center;
-    background-repeat: no-repeat;
-    height: 600px;
-    width: 100%;
+  background-image: url(/images/brownpix.png);
+  background-size: contain;
+  background-position: center;
+  background-repeat: no-repeat;
+  height: 600px;
+  width: 100%;
+}
+
+#stripCover{
+  background-image: url(/images/browncover.png);
+  background-size: contain;
+  background-position: center;
+  background-repeat: no-repeat;
+  position:absolute;
+  top: 375px;
+  left: 60px;
+  height: 80px;
+  width: 10px;
+}
+
+#strip{
+  background-image: url(/images/strippixtst.png);
+  background-size: contain;
+  background-position: center;
+  background-repeat: no-repeat;
+  position:absolute;
+  top: 375px;
+  left: 60px;
+  height: 80px;
+  width: 10px;
 }
