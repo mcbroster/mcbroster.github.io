@@ -38,7 +38,25 @@ body{
 }
 
 .move-down{
-  transform: translate(0px, 20px);
+  animation: move-effect 1.5s;
+}
+
+@keyframes move-effect{
+  0%{
+    transform: translate(0px, 20px);
+  }
+  20%{
+    transform: translate(0px, 20px);
+  }
+  40%{
+    transform: translate(0px, 20px);
+  }
+  60%{
+    transform: translate(0px, 20px);
+  }
+  80%{
+    transform: translate(0px, 20px);
+  }
 }
 
 #theText{
