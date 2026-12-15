@@ -38,24 +38,15 @@ body{
 }
 
 .move-down{
-  animation: move-effect 1.5s;
+  animation: move-effect 1s forward;
 }
 
 @keyframes move-effect{
-  0%{
-    transform: translate(0px, 20px);
+  from{
+    transform: translateY(0);
   }
-  20%{
-    transform: translate(0px, 40px);
-  }
-  40%{
-    transform: translate(0px, 60px);
-  }
-  60%{
-    transform: translate(0px, 80px);
-  }
-  80%{
-    transform: translate(0px, 100px);
+  to{
+    transform: translateY(80px);
   }
 }
 
@@ -109,4 +100,5 @@ body{
   left: 102px;
   height: 80px;
   width: 10px;
+  animation-fill-mode: forwards;
 }
