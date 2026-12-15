@@ -46,16 +46,16 @@ body{
     transform: translate(0px, 20px);
   }
   20%{
-    transform: translate(0px, 20px);
+    transform: translate(0px, 40px);
   }
   40%{
-    transform: translate(0px, 20px);
+    transform: translate(0px, 60px);
   }
   60%{
-    transform: translate(0px, 20px);
+    transform: translate(0px, 80px);
   }
   80%{
-    transform: translate(0px, 20px);
+    transform: translate(0px, 100px);
   }
 }
 
