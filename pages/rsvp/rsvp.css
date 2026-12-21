@@ -19,37 +19,6 @@ body{
   z-index: -100;
 }
 
-.flash-active {
-  animation: flash-effect 0.4s ease-out;
-}
-
-@keyframes flash-effect {
-  0% {
-    z-index: 1000;
-    opacity: 1;
-  }
-  50% {
-    opacity: 0.4;
-  }
-  100% {
-    opacity: 0;
-    z-index: -100;
-  }
-}
-
-.move-down{
-  animation: move-effect 0.4s forwards;
-}
-
-@keyframes move-effect{
-  0%{
-    transform: translateY(0);
-  }
-  100%{
-    transform: translateY(80px);
-  }
-}
-
 #theText{
   color: beige;
 }
@@ -100,4 +69,46 @@ body{
   left: 102px;
   height: 80px;
   width: 10px;
+}
+
+.flash-active {
+  animation: flash-effect 0.4s ease-out;
+}
+
+@keyframes flash-effect {
+  0% {
+    z-index: 1000;
+    opacity: 1;
+  }
+  50% {
+    opacity: 0.4;
+  }
+  100% {
+    opacity: 0;
+    z-index: -100;
+  }
+}
+
+.move-down{
+  animation: move-effect 0.4s forwards;
+}
+
+@keyframes move-effect{
+  0%{
+    transform: translateY(0);
+  }
+  100%{
+    transform: translateY(80px);
+  }
+}
+
+.expand{
+  animation: expand-effect 1s forwards;
+}
+
+@keyframes ezpand-effect{
+  to{
+    width: 40%;
+    height: 100%;
+  }
 }

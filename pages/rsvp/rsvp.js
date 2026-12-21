@@ -5,4 +5,6 @@ const strip = document.querySelector('#strip');
 booth?.addEventListener('click', (event) => {
   camFlash?.classList.add('flash-active');
   strip?.classList.add('move-down');
+
+  setTimeout(function() {strip?.classList.add('expand');}, 500);
 });
