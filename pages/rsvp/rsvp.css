@@ -94,10 +94,7 @@ body{
   background-size: contain;
   background-position: center;
   background-repeat: no-repeat;
-  position:absolute;
   z-index: 100;
-  top: 305px;
-  left: 102px;
   height: 80px;
   width: 10px;
 }
