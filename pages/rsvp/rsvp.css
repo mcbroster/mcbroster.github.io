@@ -106,7 +106,7 @@ body{
   animation: expand-effect 1s forwards;
 }
 
-@keyframes ezpand-effect{
+@keyframes expand-effect{
   to{
     width: 40%;
     height: 100%;
