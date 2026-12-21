@@ -43,10 +43,10 @@ body{
 
 @keyframes move-effect{
   0%{
-    bottom: 0px;
+    transform: translateY(0);
   }
   100%{
-    transform: 200px;
+    transform: translate(200px);
   }
 }
 
