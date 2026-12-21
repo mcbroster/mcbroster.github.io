@@ -38,7 +38,7 @@ body{
 }
 
 .move-down{
-  animation: move-effect 1s linear;
+  animation: move-effect 0.4s forwards;
 }
 
 @keyframes move-effect{
@@ -46,7 +46,7 @@ body{
     transform: translateY(0);
   }
   100%{
-    transform: translate(200px);
+    transform: translateY(100px);
   }
 }
 
