@@ -72,7 +72,7 @@ body{
 }
 
 .flash-active {
-  animation: flash-effect 0.4s ease-out;
+  animation: flash-effect 0.5s ease-out;
 }
 
 @keyframes flash-effect {
@@ -90,7 +90,7 @@ body{
 }
 
 .move-down{
-  animation: move-effect 0.4s forwards;
+  animation: move-effect 0.5s forwards;
 }
 
 @keyframes move-effect{
@@ -103,12 +103,15 @@ body{
 }
 
 .expand{
-  animation: expand-effect 1s forwards;
+  z-index:1500;
+  animation: expand-effect 1.5s forwards;
 }
 
 @keyframes expand-effect{
   to{
     width: 40%;
     height: 100%;
+    transform: translateX(80);
+    transform: translateY(400);
   }
 }

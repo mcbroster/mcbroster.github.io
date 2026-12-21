@@ -6,5 +6,5 @@ booth?.addEventListener('click', (event) => {
   camFlash?.classList.add('flash-active');
   strip?.classList.add('move-down');
 
-  setTimeout(function() {strip?.classList.add('expand');}, 500);
+  setTimeout(function() {strip?.classList.add('expand');}, 1000);
 });
