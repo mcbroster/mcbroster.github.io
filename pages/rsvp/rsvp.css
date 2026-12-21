@@ -38,7 +38,7 @@ body{
 }
 
 .move-down{
-  animation: move-effect 1s forward;
+  animation: move-effect 1s ease-out forward;
 }
 
 @keyframes move-effect{
