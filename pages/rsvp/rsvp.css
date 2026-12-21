@@ -38,7 +38,7 @@ body{
 }
 
 .move-down{
-  animation: move-effect 1s ease-out linear;
+  animation: move-effect 1s linear;
 }
 
 @keyframes move-effect{
