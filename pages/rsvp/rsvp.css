@@ -111,7 +111,7 @@ body{
   to{
     width: 80%;
     height: 200%;
-    transform: translateX(90px);
-    transform: translateY(-460px);
+    transform: translateX(85px);
+    transform: translateY(-500px);
   }
 }
