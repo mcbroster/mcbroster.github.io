@@ -109,8 +109,8 @@ body{
 
 @keyframes expand-effect{
   to{
-    width: 40%;
-    height: 100%;
+    width: 80%;
+    height: 200%;
     transform: translateX(80px);
     transform: translateY(-400px);
   }
