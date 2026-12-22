@@ -103,7 +103,8 @@ body{
 }
 
 .expand{
-  z-index:1500;
+  z-index:1500 !important;
+  left: 50px !important;
   animation: expand-effect 1.5s forwards;
 }
 
