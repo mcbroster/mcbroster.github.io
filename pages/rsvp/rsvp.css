@@ -19,6 +19,15 @@ body{
   z-index: -100;
 }
 
+#focus{
+  background-color: black;
+  opacity: 0;
+  height: 100vh;
+  width: 100vw;
+  position: absolute;
+  z-index: -100;
+}
+
 #theText{
   color: beige;
 }
@@ -86,6 +95,23 @@ body{
   100% {
     opacity: 0;
     z-index: -100;
+  }
+}
+
+.focus-active{
+  z-index: 1400 !important;
+  animation: focus-effect 0.5s forwards;
+}
+
+@keyframes focus-effect{
+  0%{
+    opacity: 0.33;
+  }
+  50%{
+    opacity: 0.66;
+  }
+  100%{
+    opacity: 0.85;
   }
 }
 
