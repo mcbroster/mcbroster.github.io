@@ -59,6 +59,7 @@ body{
   background-size: contain;
   background-position: center;
   background-repeat: no-repeat;
+  box-shadow: 120px 80px 40px 20px rgb(238, 172, 58);
   position:absolute;
   z-index: 200;
   top: 272px;
