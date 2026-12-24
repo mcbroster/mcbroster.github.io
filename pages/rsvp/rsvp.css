@@ -30,6 +30,7 @@ body{
 
 #theText{
   color: beige;
+  margin-bottom:20px;
 }
 
 #boothBg{
@@ -58,8 +59,8 @@ body{
   background-repeat: no-repeat;
   position:absolute;
   z-index: 200;
-  top: 272px;
-  left: 100px;
+  top: 570px;
+  left:900px;
   height: 150px;
   width: 12px;
 }
@@ -71,8 +72,8 @@ body{
   background-repeat: no-repeat;
   position:absolute;
   z-index: 100;
-  top: 305px;
-  left: 102px;
+  top: 605px;
+  left: 900px;
   height: 80px;
   width: 10px;
 }
@@ -132,9 +133,9 @@ body{
 
 @keyframes expand-effect{
   to{
-    width: 80%;
-    height: 200%;
+    width: 50%;
+    height: 101%;
     transform: translateY(-620px);
-    left: 50px;
+    left: 500px;
   }
 }
