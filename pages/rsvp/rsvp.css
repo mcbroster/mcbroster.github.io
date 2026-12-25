@@ -63,8 +63,8 @@ body{
   background-repeat: no-repeat;
   position:absolute;
   z-index: 200;
-  top: 43.8%;
-  left: 37%;
+  top: 47.4%;
+  left: 36.7%;
   height: 10%;
   width: 2%;
 }
@@ -76,8 +76,9 @@ body{
   background-repeat: no-repeat;
   position:absolute;
   z-index: 100;
-  left: 37%;
-  height: 10%;
+  left: 36.7%;
+  top: 49.4%;
+  height: 6%;
   width: 2%;
 }
 
