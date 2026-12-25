@@ -30,7 +30,8 @@ body{
 
 #theText{
   color: beige;
-  margin-bottom:20px;
+  position: absolute;
+  top: 20%;
 }
 
 #boothBg{
@@ -60,8 +61,8 @@ body{
   background-repeat: no-repeat;
   position:absolute;
   z-index: 200;
-  top: -338px;
-  left: -100px;
+  top: 43.8%;
+  left: 37%;
   height: 150px;
   width: 12px;
 }
@@ -73,8 +74,7 @@ body{
   background-repeat: no-repeat;
   position:absolute;
   z-index: 100;
-  top: -445px;
-  left: -100px;
+  left: 37%;
   height: 80px;
   width: 10px;
 }
